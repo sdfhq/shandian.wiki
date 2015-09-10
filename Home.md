@@ -4,6 +4,8 @@
 
 ## 维护方式
 
+首先，你需要加入该项目协作者，请注册 Github 账号，并提供给我你的用户名
+
 这里已问题方式说明，可以先看下「目录结构」帮助理解。
 
 * [Markdown 语法](https://github.com/tinyao/shandian/wiki/%E5%88%9B%E5%BB%BA%E6%88%96%E4%BF%AE%E6%94%B9%E6%96%87%E7%AB%A0)
